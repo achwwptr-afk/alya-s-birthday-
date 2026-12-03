@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A little birthday surprise ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fbf6f4;color:#514b4d;font-family:'DM Sans',sans-serif;line-height:1.8}
+.wrap{width:min(760px,90%);margin:auto}
+nav{padding:22px 0;display:flex;justify-content:space-between;color:#988c91;font-size:10px;letter-spacing:.14em}
+.hero{text-align:center;padding:70px 0 55px}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b87989}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(42px,8vw,64px);margin:18px 0}h2{font-size:32px;margin:10px 0 18px}
+.hero p,.sub{max-width:470px;margin:auto;color:#898084;font-size:14px}
+.heart{color:#d99eae;font-size:22px;margin-top:18px}
+section{padding:28px 0 54px}.card{background:#fffdfb;border:1px solid #f0e6e5;padding:clamp(24px,5vw,42px);box-shadow:0 12px 35px #8b69700a}
+.card p{font-size:14px;color:#71696d;margin:0 0 14px}.signature{font:21px 'Playfair Display',serif;color:#b87989;margin-top:24px!important}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.photo{margin:0}.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f1e5e5;border:7px solid #fffdfb;box-shadow:0 4px 18px #8b697012}
+.photo figcaption{text-align:center;font-size:11px;color:#8e8186;padding-top:8px}
+.wishes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.wish{background:#fffdfb;border:1px solid #f0e6e5;padding:20px}.wish small{font-size:10px;letter-spacing:.16em;color:#b87989}
+.wish p{font:17px/1.5 'Playfair Display',serif;margin:9px 0 0;color:#62595e}
+.music{text-align:center;background:#fffdfb;border:1px solid #f0e6e5;padding:24px;margin-top:20px}
+.music p{font-size:12px;color:#898084;margin:4px 0 12px}
+button{border:1px solid #e8cfd5;background:#fbf1f3;color:#9b6575;padding:10px 22px;border-radius:30px;font:500 12px 'DM Sans';cursor:pointer}
+.note{text-align:center;padding:50px 0 70px}.note p{font-size:13px;color:#898084}
+footer{text-align:center;padding:20px;color:#a49a9e;font-size:10px;letter-spacing:.1em}
+@media(max-width:560px){.gallery{grid-template-columns:1fr 1fr}.wishes{grid-template-columns:1fr}.hero{padding:52px 0 42px}}
+</style></head>
+<body><div class="wrap">
+<nav><span>A LITTLE BIRTHDAY SURPRISE</span><span>made with ♡</span></nav>
+<header class="hero"><div class="eyebrow">today is all about you</div>
+<h1>Happy Birthday,<br>our lovely class leader!</h1>
+<p>For the one who brings energy, care, and a little extra patience into our classroom.</p><div class="heart">♡</div>
+<div class="music"><div class="eyebrow">a little soundtrack</div><p>Press play and enjoy your little birthday moment ♡</p>
+<audio id="birthdaySong" preload="none"><source src="music/birthday-song.mp3" type="audio/mpeg"></audio>
+<button id="musicButton" type="button">▶ Play music</button></div>
+</header>
+
+<section><div class="card"><div class="eyebrow">a little birthday letter</div><h2>Dear you,</h2>
+<p>Happy birthday! Thank you for bringing so much energy into our class. You care, you try, you remind us, and somehow you keep showing up even on the days when everything feels a little chaotic.</p>
+<p>We know being the class leader isn't always easy. Sometimes your patience gets tested, and sometimes the class makes you want to take a very, very deep breath. But please remember: you don't have to carry everything perfectly.</p>
+<p>Semoga di umur yang baru ini, you get more reasons to smile, more peaceful days, and people who appreciate you as much as you deserve. Keep being your thoughtful, lively self — and don't forget to take care of yourself too.</p>
+<p class="signature">With lots of love, your class ♡</p></div></section>
+
+<section><div class="eyebrow">little moments, big memories</div><h2>Our favorite memories</h2><p class="sub">A few little snapshots that make us smile.</p>
+<div class="gallery">
+<figure class="photo"><img src="images/photo-1.jpg" alt="Birthday memory one"><figcaption>little moments ♡</figcaption></figure>
+<figure class="photo"><img src="images/photo-2.jpg" alt="Birthday memory two"><figcaption>good times together</figcaption></figure>
+<figure class="photo"><img src="images/photo-3.jpg" alt="Birthday memory three"><figcaption>one for the memories</figcaption></figure>
+</div></section>
+
+<section><div class="eyebrow">little wishes for you</div><h2>Things we hope find you</h2><div class="wishes">
+<div class="wish"><small>01 / HAPPINESS</small><p>More laughter, silly moments, and days that feel light.</p></div>
+<div class="wish"><small>02 / PEACE</small><p>A calmer classroom — at least once in a while.</p></div>
+<div class="wish"><small>03 / COURAGE</small><p>Keep trusting yourself, even when things get difficult.</p></div>
+<div class="wish"><small>04 / KINDNESS</small><p>Give yourself the same care you give everyone else.</p></div></div></section>
+
+<section class="note"><div class="heart">♡</div><p>One last reminder:</p><h2>You are appreciated<br>more than you know.</h2><p><b style="color:#b87989">Happy birthday!</b> Now go enjoy your day. No class duties today. ♡</p></section>
+<footer>made for a very special class leader · with ♡</footer></div>
+<script>
+const song=document.getElementById('birthdaySong'), btn=document.getElementById('musicButton');
+btn.addEventListener('click',async()=>{if(song.paused){try{await song.play();btn.textContent='Ⅱ Pause music'}catch(e){btn.textContent='Music file not found yet ♡'}}else{song.pause();btn.textContent='▶ Play music'}});
+song.addEventListener('ended',()=>btn.textContent='▶ Play music');
+</script></body></html>
